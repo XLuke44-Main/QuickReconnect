@@ -1,0 +1,13 @@
+[
+  {
+    "modid": "quickreconnect",
+    "name": "Quick Reconnect",
+    "description": "Quickly reconnect to your server from the pause menu.",
+    "version": "1.0.1",
+    "mcversion": "1.12.2",
+    "logoFile": "logo.png",
+    "url": "https://github.com/XLuke44-Main/QuickReconnect",
+    "authorList": ["XLuke44"],
+    "dependencies": []
+  }
+]
